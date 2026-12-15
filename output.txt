@@ -1,0 +1,26 @@
+SIMULAZIONE AGRICOLA - MACCARESE S.P.A.
+Seed: 42
+Quantita del lotto (t): frumento_duro=120, mais=114, erba_medica=41
+Valori ipotetici; giorni interi e ore equivalenti di squadra.
+
+SCENARIO ORDINARIO | raccolta max 90 t/giorno | ore squadra max 16/giorno
+  frumento_duro    120 t | inizio giorno  1 | fine giorno  6 | durata dal primo intervento  6 gg | ore squadra 24.00
+  mais             114 t | inizio giorno  1 | fine giorno  5 | durata dal primo intervento  5 gg | ore squadra 20.90
+  erba_medica       41 t | inizio giorno  2 | fine giorno  7 | durata dal primo intervento  6 gg | ore squadra 12.30
+  TOTALE           275 t | inizio giorno  1 | fine giorno  7 | durata dal primo intervento  7 gg | ore squadra 57.20
+  Picco raccolta giornaliera: 90.000 t; picco ore squadra: 13.85
+
+SCENARIO FAVOREVOLE | raccolta max 120 t/giorno | ore squadra max 24/giorno
+  frumento_duro    120 t | inizio giorno  1 | fine giorno  5 | durata dal primo intervento  5 gg | ore squadra 24.00
+  mais             114 t | inizio giorno  1 | fine giorno  4 | durata dal primo intervento  4 gg | ore squadra 20.90
+  erba_medica       41 t | inizio giorno  1 | fine giorno  6 | durata dal primo intervento  6 gg | ore squadra 12.30
+  TOTALE           275 t | inizio giorno  1 | fine giorno  6 | durata dal primo intervento  6 gg | ore squadra 57.20
+  Picco raccolta giornaliera: 120.000 t; picco ore squadra: 17.02
+
+SCENARIO SFAVOREVOLE | raccolta max 55 t/giorno | ore squadra max 10/giorno
+  frumento_duro    120 t | inizio giorno  1 | fine giorno  8 | durata dal primo intervento  8 gg | ore squadra 24.00
+  mais             114 t | inizio giorno  1 | fine giorno  7 | durata dal primo intervento  7 gg | ore squadra 20.90
+  erba_medica       41 t | inizio giorno  3 | fine giorno  9 | durata dal primo intervento  7 gg | ore squadra 12.30
+  TOTALE           275 t | inizio giorno  1 | fine giorno  9 | durata dal primo intervento  9 gg | ore squadra 57.20
+  Picco raccolta giornaliera: 55.000 t; picco ore squadra: 10.00
+

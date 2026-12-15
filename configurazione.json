@@ -1,0 +1,34 @@
+{
+  "prodotti": {
+    "frumento_duro": {
+      "quantita_min_t": 80, "quantita_max_t": 140, "capacita_raccolta_t_giorno": 45,
+      "fasi": [
+        {"nome": "mietitrebbiatura", "minuti_per_t": 7, "attesa_giorni": 0},
+        {"nome": "trasporto", "minuti_per_t": 3, "attesa_giorni": 0},
+        {"nome": "stoccaggio", "minuti_per_t": 2, "attesa_giorni": 0}
+      ]
+    },
+    "mais": {
+      "quantita_min_t": 100, "quantita_max_t": 180, "capacita_raccolta_t_giorno": 60,
+      "fasi": [
+        {"nome": "trinciatura", "minuti_per_t": 5, "attesa_giorni": 0},
+        {"nome": "trasporto", "minuti_per_t": 3, "attesa_giorni": 0},
+        {"nome": "insilamento", "minuti_per_t": 3, "attesa_giorni": 0}
+      ]
+    },
+    "erba_medica": {
+      "quantita_min_t": 40, "quantita_max_t": 75, "capacita_raccolta_t_giorno": 30,
+      "fasi": [
+        {"nome": "sfalcio", "minuti_per_t": 6, "attesa_giorni": 2},
+        {"nome": "imballaggio", "minuti_per_t": 8, "attesa_giorni": 0},
+        {"nome": "trasporto_stoccaggio", "minuti_per_t": 4, "attesa_giorni": 0}
+      ]
+    }
+  },
+  "scenari": {
+    "ordinario": {"capacita_complessiva_t_giorno": 90, "ore_squadra_giorno": 16},
+    "favorevole": {"capacita_complessiva_t_giorno": 120, "ore_squadra_giorno": 24},
+    "sfavorevole": {"capacita_complessiva_t_giorno": 55, "ore_squadra_giorno": 10}
+  },
+  "giorni_massimi": 1000
+}

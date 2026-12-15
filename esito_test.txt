@@ -1,0 +1,17 @@
+test_capacita_condivisa (test_simulazione.TestSimulazione.test_capacita_condivisa) ... ok
+test_capacita_individuali (test_simulazione.TestSimulazione.test_capacita_individuali) ... ok
+test_configurazione_non_valida (test_simulazione.TestSimulazione.test_configurazione_non_valida) ... ok
+test_confronto_scenari_esempio (test_simulazione.TestSimulazione.test_confronto_scenari_esempio) ... ok
+test_conservazione_massa (test_simulazione.TestSimulazione.test_conservazione_massa) ... ok
+test_lotti_minimi_e_massimi (test_simulazione.TestSimulazione.test_lotti_minimi_e_massimi) ... ok
+test_ore_condivise (test_simulazione.TestSimulazione.test_ore_condivise) ... ok
+test_precedenze_e_attese (test_simulazione.TestSimulazione.test_precedenze_e_attese) ... ok
+test_quantita_casuali_e_intervalli (test_simulazione.TestSimulazione.test_quantita_casuali_e_intervalli) ... ok
+test_riduzione_capacita_complessiva (test_simulazione.TestSimulazione.test_riduzione_capacita_complessiva) ... ok
+test_riproducibilita (test_simulazione.TestSimulazione.test_riproducibilita) ... ok
+test_tempi_e_lotto (test_simulazione.TestSimulazione.test_tempi_e_lotto) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.007s
+
+OK
